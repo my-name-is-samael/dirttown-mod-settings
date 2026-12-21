@@ -1,0 +1,10 @@
+# Mod Settings: a shared place for mods' entries in the game's Settings window (library, no gameplay on its own).
+name = "Mod Settings"
+version = "1.0.0"
+author = "TontonSamael"
+description = "Library for mods: categories and entries (toggle, slider, choice) in the Settings window, without clashes between mods. Values are stored in mod_configs/mod_settings.ini."
+loader = "4.0"
+enabled = true
+game = ["8bc760ee0dcf"]
+needs = ["mod_settings.dll"]
+events = ["frame"]
