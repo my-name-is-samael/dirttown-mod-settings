@@ -29,7 +29,7 @@ write mods.
 - The values are shared by all the game profiles of the machine.
 
 ## For mod authors
-Copy [`include/mod_settings.h`](include/mod_settings.h) into your mod. The library is found at run time by name, so your mod does not
+Copy [`include/mod_settings.h`](include/mod_settings.h) into your mod. The library is found at run time, so your mod does not
 link to it; if it is not installed the calls simply return 0 / your fallback value.
 
 ```c
